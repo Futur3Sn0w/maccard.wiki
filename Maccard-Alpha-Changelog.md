@@ -1,11 +1,11 @@
 # Maccard Alpha testing
 Maccard is currently in alpha testing to select users. If you're redirected here, the changelog is below!
-The latest version will always be here at the top.
+The latest version will always be here at the top.   
+It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
+
 ***
 
 ### v0.0.9 (~240mb)
-[Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes)
-
     New:
     - Theme toggle icon animates when clicked
     - Media controls now animate when clicked
