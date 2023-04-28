@@ -3,6 +3,30 @@ Maccard is currently in alpha testing to select users. If you're redirected here
 The latest version will always be here at the top.
 ***
 
+### v0.0.9 (~240mb)
+[Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes)
+
+    New:
+    - Theme toggle icon animates when clicked
+    - Media controls now animate when clicked
+    - Redesigned menubar icon
+    - Version banner; enable or disable from settings
+    - 'Top' section has been refined with new Search and Maccard Settings buttons
+    
+    Fixes & changes:
+    - ‘Quit app’ function in an app’s context menu should now work more reliably
+    - Opening/switching apps should be more reliable
+    - The app should flicker less in card mode when interacting with apps
+    - Settings should no longer do anything when clicking it’s windowlabel
+    - Fixed rare bug where “oascript” would appear in window list
+    - Window names (for debugging) should no longer show on apps
+    - Apps in the windowlist are now slimmed down in card mode
+    - Taskbar mode
+      - Overall more reliable
+      - Should now show and hide correctly when launching/relaunching the app
+      - Window should now update automatically when closing settings
+      - Clicking the menubar icon will now show the context menu instead of hiding the app
+
 ### v0.0.8 (~245mb)
     
     New:
