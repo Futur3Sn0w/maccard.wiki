@@ -5,6 +5,29 @@ It's highly recommended to check out the [Maccard Known Bugs & Notes](https://gi
 
 ***
 
+### v0.0.10 (~240mb)
+> **Note:** This version (un)officially **drops** support for **High Sierra (10.13)**. The app may continue functioning or may cease to open.
+Please consider migrating if possible.
+
+    New:
+    - Further refined ‘top’ section to match other controls
+    - Redesigned settings window
+    - Added buttons to open System Settings and Maccard settings
+    - Added new setting to toggle the battery widget
+
+    Fixes & changes:
+    - Windowlist
+      - Should be MUCH more responsive both in taskbar and card modes
+      - Flickers a lot less due to reworked window-retrieving function
+      - Updates much quicker due to reworked window-retrieving function
+    - Battery percentage has returned and should be much more reliable
+    - Fixed padding bug on version banner in taskbar mode
+    - Refined music controls to match other controls
+    - Interactive controls are now dimmed and will light up when hovered
+    - Reworked app icon library to be more universal
+    - Fixed Firefox app icon bug
+    - Apps missing an icon in the app icon library will now show a placeholder icon
+
 ### v0.0.9 (~240mb)
     New:
     - Theme toggle icon animates when clicked
