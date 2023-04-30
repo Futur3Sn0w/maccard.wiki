@@ -5,7 +5,7 @@ It's highly recommended to check out the [Maccard Known Bugs & Notes](https://gi
 
 ***
 
-### v0.1.0 (~240mb)
+### v0.1.0 (~245mb)
 > **Note:** Remove Maccard Alpha before installing Pre-Beta.
 
     New:
