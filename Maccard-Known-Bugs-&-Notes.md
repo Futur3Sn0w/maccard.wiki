@@ -1,4 +1,5 @@
 ## Notes:
+- Maccard is only compatible with **macOS 10.14 Mojave or later**
 - Maccard is a large app due to the inclusion of the app icon library
 - Maccard is not signed and may require a rightclick+’Open’ to run for the first time
 - Maccard may request a handful of permissions at first launch.   
