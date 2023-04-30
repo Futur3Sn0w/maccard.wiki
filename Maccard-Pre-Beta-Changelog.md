@@ -6,7 +6,7 @@ It's highly recommended to check out the [Maccard Known Bugs & Notes](https://gi
 ***
 
 ### v0.1.0 (~240mb)
-> **Note:** Initial launch may be a bit buggy... Use the relaunch option in the menubar icon's context menu to relaunch.
+> **Note:** Remove Maccard Alpha before installing Pre-Beta.
 
     New:
     - Manually toggle the macOS dock with a new button in settings
