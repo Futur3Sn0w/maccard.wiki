@@ -4,7 +4,7 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
-### v0.1.1 (~245mb)
+### v0.1.1 (~240mb)
 
     New:
     - Complete rework of app-launching backend
