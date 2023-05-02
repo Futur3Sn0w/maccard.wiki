@@ -4,6 +4,31 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.2.0 (~240mb)
+
+    New:  
+    - You can now select a media player in Settings:
+        - Play/pause button will change when selected player is played/paused; will update in the background
+        - Selected player’s icon will appear in the media controls section, click to open the player
+        - In taskbar mode, the entire player will animate when clicked, and clicking anywhere (outside of media buttons) will open the selected player
+        - Selected player will not appear in windowlist
+        - If you have ‘Use as media keys’ selected, the player will revert to the old behavior (just displays play button; no song info available)
+    - You can now make the app ‘always on top’ in Settings:
+        - Only available in card mode
+        - The app may briefly flash when defocused (i.e., when you click off of the main window)
+        - When switching from taskbar mode, the card appears in the bottom-left for you drag anywhere on screen
+        - Some actions within Maccard will hide its main window even when pinned to top. This is intentional.
+    - You can now hide System Information in Settings:
+        - Hides the apple logo with your OS info
+        - Enables the older (v1) ‘top’ area design
+    - Trash widget now shows the trash status in the icon (outlined when empty; solid when full)
+
+    Fixes & changes:  
+    - Fixed some padding and general layout tweaks have been made to make things look+act better
+    - Fixed some issues with horizontal overflow in taskbar mode
+    - Fixed bug where ‘Running apps’ label would still show when no apps are listed
+    - Added more blacklisted system apps (CoreLocationAgent, Spotlight, etc)
+
 ### v0.1.1 (~240mb)
 
     New:
