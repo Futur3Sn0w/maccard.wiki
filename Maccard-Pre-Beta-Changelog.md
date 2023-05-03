@@ -4,6 +4,17 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.2.1 (~240mb)
+    New:  
+    - Clicking on the battery widget will now open Battery/Energy Saver preferences in system settings
+    - Clicking on the system information button will now open About This Mac
+
+    Fixes & changes:   
+    - Running apps that are pinned will now only show in quicklaunch (with a white border running indicator)
+    - Media controls:
+      - Player controls selected app now instead of just activating system controls
+      - New: scroll up or down on the player to switch between controls, track info, and system volume!
+
 ### v0.2.0 (~240mb)
 
     New:  
