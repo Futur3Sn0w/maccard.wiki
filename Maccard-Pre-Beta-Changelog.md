@@ -4,6 +4,27 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.3.0 (~240mb) 
+    New:
+    - You can now drag and drop to rearrange your pinned apps. They will save automatically!
+    - You no longer have to right-click to quit a running app. Just hover over it and click the ‘X’
+    - Added storage widget; displays startup disk name and percentage of available storage
+      - Note: This version of the widget shows the /dev/disk# instead of the friendly name. This will be changed in a later update.
+
+    Fixes & changes:
+    - Fixed volume slider opening the current media app on mouseup
+    - Fixed context menu on currently open pinned apps
+    - Temporarily removed VLC option from media players (will return in future update)
+    - Refined taskbar windowlist
+    - Refined light & dark mode colors to be more uniform with better contrast
+    - Revised search area:
+      - Renamed ‘Hide system info’ to ‘Classic search layout’ (Collapses into  so you can still access ‘About This Mac’)
+      - Settings button now shows gear instead of ellipsis
+    - Revised widgets area:
+      - New header bar; click ‘expand’ button to show all widgets
+      - Now expanded by default in card mode
+      - Scroll to view other widgets without expanding
+
 ### v0.2.1 (~240mb)
     New:  
     - Clicking on the battery widget will now open Battery/Energy Saver preferences in system settings
