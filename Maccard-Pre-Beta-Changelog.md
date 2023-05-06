@@ -4,6 +4,13 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.3.1 (~240mb)
+
+    Fixes & changes:
+      - Fixes for search area (search, sysinfo, settings)
+      - Window should resize much more smoothly in various instances
+      - Removed redundant Window context menu (right-click the tray for the same options)
+
 ### v0.3.0 (~240mb) 
     New:
     - You can now drag and drop to rearrange your pinned apps. They will save automatically!
