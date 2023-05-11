@@ -4,6 +4,30 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.4.0 (~260mb)
+    New:  
+    - (Beta) Areas
+    Swipe through different ‘areas’ of your Mac, from running apps to pinned folders and more.
+      - Swipe left/right in card mode (up/down in taskbar mode) to view other areas
+      - Drag a folder from your Mac to the new Pinned Locations area to pin it for easy access
+      - Right-click a folder and select remove to unpin it
+      - The area’s label will appear to the left in taskbar mode
+    - Settings applet gets an overhaul:
+      - New design based on macOS Ventura System Settings app
+      - Tabs for different parts of Maccard
+      - Persistent button for toggling macOS’ dock
+
+    Fixes & changes:  
+    - Areas
+      - Areas now have a translucent background to better distinguish them from the background
+      - In card mode, the min-height has been increased to fit more items by default
+      - QuickLaunch is combined with the applist for a more seamless look in card and taskbar modes
+    - Settings:
+      - New option to enable/disable Area labels
+      - New option to stretch the media player background to fit the current layout
+    - Fixed an issue with pinned apps being unable to show context menu
+    - Fixed an issue with some glyphs & symbols not appearing when offline
+
 ### v0.3.1 (~240mb)
 
     Fixes & changes:
