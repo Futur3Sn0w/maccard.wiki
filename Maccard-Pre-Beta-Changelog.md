@@ -4,6 +4,23 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.4.1 (~233mb) 
+    New: 
+    - Settings
+        - New ‘Updates (Beta)’ tab
+            - Added for upcoming Github releases
+            - Enables in-app checking for & downloading updates
+        - Media player options
+            - ‘Expand media player’ option has been reworked to show the full media player in Card layout
+            - ‘Stretch’ option in settings has been renamed to ‘Expand’ to reflect above change
+        - Added underlying structure for autohide (not yet available)
+        - Padding and layout tweaks
+
+    Fixes & changes: 
+    - Fixed bug with Locations area opening the folder’s icon instead of the actual folder
+    - Further reduced app icon library size
+    - Updated jQuery to v3.7.0
+
 ### v0.4.0 (~260mb)
     New:  
     - (Beta) Areas
