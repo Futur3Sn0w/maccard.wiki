@@ -4,6 +4,22 @@ The latest version will always be here at the top.
 It's highly recommended to check out the [Maccard Known Bugs & Notes](https://github.com/Futur3Sn0w/maccard/wiki/Maccard-Known-Bugs-&-Notes) page for more information.
 
 ***
+### v0.4.2 (~233mb) Final Pre-Beta Update
+    New:
+    - Settings
+        - Sub-labels describing what the option does
+        - New ‘About Maccard’ page with changelog and project links
+        - Tab buttons now have a small icon
+
+    Fixes & changes:
+    - Fixed first-launch defaults:
+        - Media player will now use ‘keys’ option
+        - Area labels shown
+    - Fixed issue with widgets not snapping after scrolling
+    - Fixed bug with windowlist items not being right-clickable
+    - Fixed bug where window wouldn’t refresh on ⌘+R
+    - Reworked show/hide window commands to be more reliable
+
 ### v0.4.1 (~233mb) 
     New: 
     - Settings
